@@ -21,6 +21,10 @@ The Github repository is integrated with Azure to provide continuous integration
 
 The workflow that carries out the CI/CD also executes a Postman collection of tests on the deployed api.
 
+### Customer Database Design
+
+<img src="https://github.com/user-attachments/assets/9a87d367-2c08-4cb2-b9a7-3ed159f05690" width="20%"/>  
+
 ### Code
 
 The code for **mos-customer-api** can be found at [code](https://github.com/HammerheadShark666/mos-customer-api)
